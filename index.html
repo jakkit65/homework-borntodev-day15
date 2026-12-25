@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Your Brand | Digital Camera</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="topbar">
+    <a href="#home" class="brand">Your Brand</a>
+    <nav>
+      <ul class="nav-menu">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#products">Products</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="home" class="container">
+    <section id="products" class="card-section product-grid">
+      <div class="product-media">
+        <div class="product-image-box">
+          <img
+            src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 420'%3E%3Crect width='600' height='420' fill='%23e2e8f0'/%3E%3Crect x='185' y='105' width='120' height='36' rx='10' fill='%23334155'/%3E%3Crect x='430' y='115' width='55' height='22' rx='6' fill='%2364748b'/%3E%3Crect x='95' y='132' width='410' height='210' rx='26' fill='%231e293b'/%3E%3Crect x='95' y='170' width='410' height='125' fill='%230f172a'/%3E%3Ccircle cx='305' cy='235' r='82' fill='%23475569' stroke='%23cbd5e1' stroke-width='8'/%3E%3Ccircle cx='305' cy='235' r='56' fill='%23020617'/%3E%3Ccircle cx='305' cy='235' r='34' fill='%230369a1' opacity='0.85'/%3E%3Ccircle cx='288' cy='218' r='11' fill='%23bae6fd' opacity='0.8'/%3E%3Ccircle cx='145' cy='160' r='10' fill='%23ef4444'/%3E%3Ctext x='300' y='385' text-anchor='middle' font-family='sans-serif' font-size='22' font-weight='bold' fill='%23334155'%3EDigital Camera ProShot X100%3C/text%3E%3C/svg%3E"
+            alt="Digital Camera ProShot X100">
+        </div>
+
+        <div class="stock-box">
+          <div class="stock-header">
+            <span>Stock คงเหลือ (15 / 20 ชิ้น)</span>
+            <span class="stock-percent">75%</span>
+          </div>
+          <div class="stock-bar-track" aria-label="Stock 75%">
+            <div class="stock-bar-fill"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-info">
+        <span class="product-badge">Digital Camera</span>
+        <h1 class="product-title">ProShot X100 Digital Camera</h1>
+        <p class="product-desc">
+          กล้องดิจิทัลมิเรอร์เลสขนาดกะทัดรัด ความละเอียดสูง พร้อมระบบโฟกัสอัตโนมัติความเร็วสูงและกันสั่น 5 แกน
+          เหมาะทั้งงานถ่ายภาพนิ่งระดับมืออาชีพและวิดีโอระดับ 4K ใช้งานได้ยาวนานตลอดวัน
+        </p>
+        <div class="product-price">$899.00</div>
+
+        <div class="purchase-row">
+          <div class="qty-group">
+            <label for="quantity">จำนวน</label>
+            <input type="number" id="quantity" value="1" min="1" max="15">
+          </div>
+          <button type="button" id="add-to-cart-btn" class="btn-primary">Add to Cart</button>
+        </div>
+
+        <div id="cart-status" class="cart-status"></div>
+      </div>
+    </section>
+
+    <section class="card-section">
+      <h2 class="section-heading">Specifications</h2>
+      <div class="specs-grid">
+        <div class="spec-item">
+          <div class="spec-label">Display</div>
+          <div class="spec-value">3.2" OLED Touchscreen (Tiltable)</div>
+        </div>
+        <div class="spec-item">
+          <div class="spec-label">Resolution</div>
+          <div class="spec-value">33 MP / 4K 60fps Video</div>
+        </div>
+        <div class="spec-item">
+          <div class="spec-label">Processor</div>
+          <div class="spec-value">X-Vision Pro Quad-Core Engine</div>
+        </div>
+        <div class="spec-item">
+          <div class="spec-label">RAM</div>
+          <div class="spec-value">4 GB High-Speed Buffer</div>
+        </div>
+        <div class="spec-item">
+          <div class="spec-label">Storage</div>
+          <div class="spec-value">Dual SD UHS-II (Max 1 TB)</div>
+        </div>
+        <div class="spec-item">
+          <div class="spec-label">Battery</div>
+          <div class="spec-value">2,280 mAh (ถ่ายได้ 650 ภาพ)</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="card-section">
+      <h2 class="section-heading">Rate this Product</h2>
+      <form id="rating-form" class="rating-form">
+        <div class="form-field">
+          <label for="rating-score">คะแนน (1 - 5)</label>
+          <select id="rating-score" required>
+            <option value="5">5 - ดีเยี่ยม (★★★★★)</option>
+            <option value="4">4 - ดีมาก (★★★★☆)</option>
+            <option value="3">3 - ปานกลาง (★★★☆☆)</option>
+            <option value="2">2 - พอใช้ (★★☆☆☆)</option>
+            <option value="1">1 - ควรปรับปรุง (★☆☆☆☆)</option>
+          </select>
+        </div>
+
+        <div class="form-field">
+          <label for="review-comment">ความคิดเห็นเพิ่มเติม</label>
+          <input type="text" id="review-comment" placeholder="เขียนรีวิวการใช้งานสินค้านี้..." required>
+        </div>
+
+        <button type="submit" class="btn-primary">Submit Rating</button>
+      </form>
+    </section>
+
+    <section class="card-section">
+      <h2 class="section-heading">Reviews</h2>
+      <div id="reviews-list" class="reviews-grid">
+        <article class="review-card">
+          <div class="review-header">
+            <span class="reviewer-name">Somchai K.</span>
+            <span class="review-stars">★★★★★ (5/5)</span>
+          </div>
+          <p class="review-text">ภาพคมชัดมาก โฟกัสไว น้ำหนักเบาพกพาสะดวก แบตอึดใช้ถ่ายทริปเต็มวันได้สบายครับ</p>
+        </article>
+
+        <article class="review-card">
+          <div class="review-header">
+            <span class="reviewer-name">Nattapong P.</span>
+            <span class="review-stars">★★★★☆ (4/5)</span>
+          </div>
+          <p class="review-text">จอ OLED สีสวย ทัชสกรีนลื่น ถ่ายวิดีโอ 4K เนียนดีมาก ส่งของไวแพ็กมาอย่างดี</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact" class="footer">
+    <h2>Contact Your Brand</h2>
+    <p>Email: support@yourbrand.com | Tel: 02-123-4567</p>
+    <p>© 2026 Your Brand. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
